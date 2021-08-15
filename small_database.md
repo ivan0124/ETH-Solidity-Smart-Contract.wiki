@@ -6,4 +6,4 @@ Step1: **Compile** Contract
 ![Compile Step by Remix](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/pic/0815_2.png)
 
 Step2: **Deploy** Contract
-![Deploy Step by Remix](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/pic/0815_1.png)
+![Deploy Step by Remix](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/pic/0815_3.png)
