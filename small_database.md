@@ -2,5 +2,8 @@
 * Contract deploy on`Ropsten 測試網路`, **Contract Address**: `0xAA07b4C1cC3499B0cd28041Ad39a46faa1de82C3`
 * Go to [Remix IDE Environmet](https://remix.ethereum.org/) to compile and deploy [small_database.sol](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/samll_database.sol) contract
 
-Step2: Deploy Contract
+Step1: **Compile** Contract
+![Compile Step by Remix](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/pic/0815_2.png)
+
+Step2: **Deploy** Contract
 ![Deploy Step by Remix](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/pic/0815_1.png)
