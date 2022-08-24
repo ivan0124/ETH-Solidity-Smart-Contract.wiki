@@ -12,4 +12,4 @@ Step1: **Compile** Contract
 Step2: **Deploy** Contract
 ![Deploy Step by Remix](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/pic/0815_3.png)
 
-AVAX Network Contract Address: 0x4E4a0eFf20D18bc5e4304895ee5d5A5b238d9692
+**AVAX Network Contract Address:** 0x4E4a0eFf20D18bc5e4304895ee5d5A5b238d9692
