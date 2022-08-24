@@ -14,4 +14,4 @@
 
 (2)**ETH-TP** can withdraw Eth from **EtherWallet** Contract
 
-(3)**EtherWallet** can call **small_database** set/get function
+(3)**EtherWallet** can call **small_database** add/get function
