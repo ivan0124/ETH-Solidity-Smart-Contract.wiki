@@ -10,8 +10,12 @@
 
 #  How to use
 
-(1)**ETH-TP**(Metamask) can transfer Eth to **EtherWallet** Contract
+(1)**ETH-TP**(Metamask) can transfer _Eth_ to **EtherWallet** Contract
 
-(2)**ETH-TP**(Metamask) can withdraw Eth from **EtherWallet** Contract
+(2)**ETH-TP**(Metamask) can withdraw _Eth_ from **EtherWallet** Contract
 
 (3)**EtherWallet** can call **small_database** add/get function
+
+(4)**ETH-TP**(Metamask) can transfer _USDT_ to **EtherWallet** Contract
+
+
