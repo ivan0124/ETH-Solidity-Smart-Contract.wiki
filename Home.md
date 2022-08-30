@@ -9,4 +9,4 @@
 * [[small_database]]
 * [[Ether Wallet]]
 * [[ERC20 Token Example]]
-*[[Ether Ropsten Test Net]]
+* [[Ether Ropsten Test Net]]
