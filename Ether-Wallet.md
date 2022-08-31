@@ -8,7 +8,7 @@
 * [small_database Contract Source Code](https://github.com/ivan0124/ETH-Solidity-Smart-Contract/blob/main/samll_database.sol)
 
 
-#  How to use
+#  Feature
 
 (1)**ETH-TP**(Metamask) can transfer _Eth_ to **EtherWallet** Contract
 
@@ -17,5 +17,7 @@
 (3)**EtherWallet** can call **small_database** add/get function
 
 (4)**ETH-TP**(Metamask) can transfer _USDT_ to **EtherWallet** Contract
+
+(5)**ETH-TP**(Metamask) can withdraw _USDT_ from **EtherWallet** Contract
 
 
